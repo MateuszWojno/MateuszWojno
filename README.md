@@ -32,7 +32,8 @@ End-to-end analysis of the Polish IT job market built on data I collect myself e
 </table>
 
 ```text
-Selenium scraping → Pydantic validation → pandas cleaning → PostgreSQL → Power BI · EDA · XGBoost
+Selenium scraping → Pydantic validation → pandas cleaning
+→ PostgreSQL → Power BI dashboard · EDA · XGBoost model
 ```
 
 - Scheduled weekly collection with logs, checkpoints and recovery after interruptions
